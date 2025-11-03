@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* Estilos globais opcionais */
+body {
+  background-color: var(--color-background, #f9fafb);
+  color: var(--color-text, #0f172a);
+  font-family: "Inter", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
