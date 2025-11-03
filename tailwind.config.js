@@ -6,9 +6,6 @@ export default {
   ],
   theme: {
     extend: {
-      fontFamily: {
-        sans: ["Inter", "system-ui", "sans-serif"],
-      },
       colors: {
         primary: "var(--color-primary)",
         secondary: "var(--color-secondary)",
@@ -19,7 +16,9 @@ export default {
       borderRadius: {
         theme: "var(--radius)",
       },
+      fontFamily: {
+        sans: ["Inter", "system-ui", "sans-serif"],
+      },
     },
   },
-  plugins: [],
 };
